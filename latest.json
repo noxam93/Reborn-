@@ -3,15 +3,15 @@
   "aid": 115,
   "server": "EmpirefourkingdomsExGG2_3",
   "server_label": "E4K Polska 1",
-  "fetched_at": "2026-12-19T21:43:09.649141+00:00",
+  "fetched_at": "2026-12-20T00:04:52.538669+00:00",
   "player_count": 64,
-  "total_might": 5099975193,
+  "total_might": 5100082213,
   "players": [
     {
       "oid": 273782,
       "name": "Dark_Imperator",
       "honor": 1124,
-      "might": 335324828,
+      "might": 335336072,
       "loot_current": 94359912,
       "loot_highest": 13164031243,
       "level": 70,
@@ -21,7 +21,7 @@
       "oid": 271439,
       "name": "Gerg",
       "honor": 1036,
-      "might": 281483663,
+      "might": 281466488,
       "loot_current": 853104007,
       "loot_highest": 4348162649,
       "level": 70,
@@ -31,8 +31,8 @@
       "oid": 983615,
       "name": "Raven333",
       "honor": 2444,
-      "might": 254011770,
-      "loot_current": 4395249,
+      "might": 254019520,
+      "loot_current": 4219439,
       "loot_highest": 5540524813,
       "level": 70,
       "legend": 950
@@ -41,8 +41,8 @@
       "oid": 145184,
       "name": "Aldo Raine",
       "honor": 1025,
-      "might": 250928695,
-      "loot_current": 2476778,
+      "might": 251008181,
+      "loot_current": 2427242,
       "loot_highest": 4244024072,
       "level": 70,
       "legend": 950
@@ -50,8 +50,8 @@
     {
       "oid": 1718275,
       "name": ".Wini7.",
-      "honor": 1904,
-      "might": 229824000,
+      "honor": 1564,
+      "might": 229853040,
       "loot_current": 639281566,
       "loot_highest": 7084556565,
       "level": 70,
@@ -70,9 +70,9 @@
     {
       "oid": 173914,
       "name": "IllegalBlonde",
-      "honor": 1904,
+      "honor": 1833,
       "might": 228672905,
-      "loot_current": 158214030,
+      "loot_current": 144779787,
       "loot_highest": 5570106403,
       "level": 70,
       "legend": 950
@@ -81,7 +81,7 @@
       "oid": 1774409,
       "name": "Nathalie93",
       "honor": 245,
-      "might": 211864622,
+      "might": 211867382,
       "loot_current": 18961195,
       "loot_highest": 2900370740,
       "level": 70,
@@ -101,7 +101,7 @@
       "oid": 1834428,
       "name": "Wojtas2137",
       "honor": 1237,
-      "might": 165510605,
+      "might": 165514103,
       "loot_current": 144693193,
       "loot_highest": 1177354123,
       "level": 70,
@@ -131,7 +131,7 @@
       "oid": 888925,
       "name": "gwid",
       "honor": 1481,
-      "might": 120260582,
+      "might": 120258261,
       "loot_current": 4843282,
       "loot_highest": 1293943968,
       "level": 70,
@@ -141,7 +141,7 @@
       "oid": 1679328,
       "name": "Sopelo",
       "honor": 1244,
-      "might": 115401880,
+      "might": 115409140,
       "loot_current": 53202419,
       "loot_highest": 1068462629,
       "level": 70,
@@ -170,9 +170,9 @@
     {
       "oid": 1417454,
       "name": "Bolesław chrobr",
-      "honor": 1982,
-      "might": 108792415,
-      "loot_current": 260898917,
+      "honor": 1873,
+      "might": 108736844,
+      "loot_current": 262530271,
       "loot_highest": 4154522381,
       "level": 70,
       "legend": 950
@@ -181,8 +181,8 @@
       "oid": 53340,
       "name": "szaft",
       "honor": 1312,
-      "might": 101949491,
-      "loot_current": 13056941,
+      "might": 101948516,
+      "loot_current": 12273525,
       "loot_highest": 2429026480,
       "level": 70,
       "legend": 950
@@ -191,7 +191,7 @@
       "oid": 1197230,
       "name": "kappa123",
       "honor": 1358,
-      "might": 95857567,
+      "might": 95862913,
       "loot_current": 212180350,
       "loot_highest": 393245322,
       "level": 70,
@@ -201,7 +201,7 @@
       "oid": 140466,
       "name": "DZIERZAN",
       "honor": 618,
-      "might": 95430791,
+      "might": 95412082,
       "loot_current": 19063441,
       "loot_highest": 891924830,
       "level": 70,
@@ -221,8 +221,8 @@
       "oid": 1295460,
       "name": "VanKord 2.0",
       "honor": 1883,
-      "might": 88511293,
-      "loot_current": 119568102,
+      "might": 88513573,
+      "loot_current": 107611292,
       "loot_highest": 9440793923,
       "level": 70,
       "legend": 950
@@ -241,7 +241,7 @@
       "oid": 1270327,
       "name": "maksik",
       "honor": 1082,
-      "might": 82859177,
+      "might": 82859227,
       "loot_current": 3250693,
       "loot_highest": 489990355,
       "level": 70,
@@ -261,8 +261,8 @@
       "oid": 638767,
       "name": "Wykidajło",
       "honor": 801,
-      "might": 68838861,
-      "loot_current": 1963193,
+      "might": 68810162,
+      "loot_current": 1923929,
       "loot_highest": 332150191,
       "level": 70,
       "legend": 950
@@ -271,7 +271,7 @@
       "oid": 1834928,
       "name": "-Izud-Jacek-",
       "honor": 1032,
-      "might": 64288462,
+      "might": 64290382,
       "loot_current": 17668458,
       "loot_highest": 676591224,
       "level": 70,
@@ -281,7 +281,7 @@
       "oid": 222651,
       "name": "botrop",
       "honor": 429,
-      "might": 58907035,
+      "might": 58992489,
       "loot_current": 2282385,
       "loot_highest": 120840320,
       "level": 70,
@@ -301,8 +301,8 @@
       "oid": 1847009,
       "name": "Włóczykij",
       "honor": 1712,
-      "might": 58504495,
-      "loot_current": 220297968,
+      "might": 58489963,
+      "loot_current": 220331861,
       "loot_highest": 658391013,
       "level": 70,
       "legend": 950
@@ -321,7 +321,7 @@
       "oid": 60811,
       "name": "jarek 31",
       "honor": 2071,
-      "might": 54993087,
+      "might": 54994803,
       "loot_current": 21107247,
       "loot_highest": 1424537526,
       "level": 70,
@@ -350,9 +350,9 @@
     {
       "oid": 535240,
       "name": "Placek78",
-      "honor": 1741,
-      "might": 48506321,
-      "loot_current": 50407617,
+      "honor": 1599,
+      "might": 48528047,
+      "loot_current": 46154990,
       "loot_highest": 459682283,
       "level": 70,
       "legend": 950
@@ -361,8 +361,8 @@
       "oid": 1153991,
       "name": "N0R",
       "honor": 1104,
-      "might": 45987505,
-      "loot_current": 3524554,
+      "might": 45981505,
+      "loot_current": 3316253,
       "loot_highest": 987705852,
       "level": 70,
       "legend": 950
@@ -371,7 +371,7 @@
       "oid": 1878344,
       "name": "-BLACK REAPER-",
       "honor": 1019,
-      "might": 44423913,
+      "might": 44532367,
       "loot_current": 40309249,
       "loot_highest": 926366514,
       "level": 70,
@@ -411,7 +411,7 @@
       "oid": 1870884,
       "name": "EwaKropka",
       "honor": 1049,
-      "might": 37323157,
+      "might": 37256695,
       "loot_current": 18498959,
       "loot_highest": 799694378,
       "level": 70,
@@ -421,8 +421,8 @@
       "oid": 1170944,
       "name": "hrabia Piotr",
       "honor": 1346,
-      "might": 34840913,
-      "loot_current": 5462881,
+      "might": 34846723,
+      "loot_current": 5244366,
       "loot_highest": 963110244,
       "level": 70,
       "legend": 950
@@ -431,7 +431,7 @@
       "oid": 26911,
       "name": "Vortex",
       "honor": 1205,
-      "might": 34564793,
+      "might": 34571129,
       "loot_current": 263752909,
       "loot_highest": 1071174429,
       "level": 70,
@@ -441,8 +441,8 @@
       "oid": 1806100,
       "name": "kiler171",
       "honor": 2146,
-      "might": 34059455,
-      "loot_current": 246453371,
+      "might": 34060973,
+      "loot_current": 221808034,
       "loot_highest": 456844733,
       "level": 70,
       "legend": 950
@@ -470,9 +470,9 @@
     {
       "oid": 1345366,
       "name": "Andrzejklimek83",
-      "honor": 1129,
-      "might": 24303024,
-      "loot_current": 2308090,
+      "honor": 1097,
+      "might": 24253913,
+      "loot_current": 2261928,
       "loot_highest": 917252121,
       "level": 70,
       "legend": 950
@@ -481,7 +481,7 @@
       "oid": 1230550,
       "name": "Baobab",
       "honor": 694,
-      "might": 22534969,
+      "might": 22536529,
       "loot_current": 228325857,
       "loot_highest": 475951887,
       "level": 70,
@@ -491,8 +491,8 @@
       "oid": 1836535,
       "name": "Bawid",
       "honor": 681,
-      "might": 22346584,
-      "loot_current": 4513215,
+      "might": 22308502,
+      "loot_current": 4332686,
       "loot_highest": 312608983,
       "level": 70,
       "legend": 921
@@ -521,8 +521,8 @@
       "oid": 1915987,
       "name": "Ciuciek1984",
       "honor": 838,
-      "might": 15558174,
-      "loot_current": 439179437,
+      "might": 15567743,
+      "loot_current": 395261493,
       "loot_highest": 659773779,
       "level": 70,
       "legend": 950
@@ -531,7 +531,7 @@
       "oid": 511724,
       "name": "Monik...",
       "honor": 1115,
-      "might": 14833581,
+      "might": 14822669,
       "loot_current": 13215568,
       "loot_highest": 1688699156,
       "level": 70,
@@ -551,7 +551,7 @@
       "oid": 1951415,
       "name": "Łobuz Śmiały",
       "honor": 653,
-      "might": 10567996,
+      "might": 10569196,
       "loot_current": 16787523,
       "loot_highest": 364875010,
       "level": 70,
@@ -571,7 +571,7 @@
       "oid": 1856395,
       "name": "VERIKAS",
       "honor": 795,
-      "might": 9315838,
+      "might": 9320180,
       "loot_current": 3456961,
       "loot_highest": 216981224,
       "level": 70,
@@ -601,8 +601,8 @@
       "oid": 1798301,
       "name": "Urbo",
       "honor": 844,
-      "might": 7121320,
-      "loot_current": 101493451,
+      "might": 7127260,
+      "loot_current": 91344106,
       "loot_highest": 339894073,
       "level": 70,
       "legend": 370
@@ -611,8 +611,8 @@
       "oid": 1382313,
       "name": "Holmes",
       "honor": 919,
-      "might": 2626494,
-      "loot_current": 181097688,
+      "might": 2637804,
+      "loot_current": 162987919,
       "loot_highest": 382473849,
       "level": 70,
       "legend": 950
@@ -651,42 +651,42 @@
   "prev_players": {
     "273782": {
       "honor": 1124,
-      "might": 335272862,
+      "might": 335324828,
       "loot_current": 94359912
     },
     "271439": {
       "honor": 1036,
-      "might": 281610889,
+      "might": 281483663,
       "loot_current": 853104007
     },
     "983615": {
       "honor": 2444,
-      "might": 254005155,
+      "might": 254011770,
       "loot_current": 4395249
     },
     "145184": {
       "honor": 1025,
-      "might": 250919191,
+      "might": 250928695,
       "loot_current": 2476778
-    },
-    "315695": {
-      "honor": 1983,
-      "might": 229354480,
-      "loot_current": 341442912
     },
     "1718275": {
       "honor": 1904,
-      "might": 229331360,
+      "might": 229824000,
       "loot_current": 639281566
     },
+    "315695": {
+      "honor": 1983,
+      "might": 229342754,
+      "loot_current": 341442912
+    },
     "173914": {
-      "honor": 1866,
-      "might": 229211652,
-      "loot_current": 155725355
+      "honor": 1904,
+      "might": 228672905,
+      "loot_current": 158214030
     },
     "1774409": {
       "honor": 245,
-      "might": 211861262,
+      "might": 211864622,
       "loot_current": 18961195
     },
     "1255555": {
@@ -696,27 +696,27 @@
     },
     "1834428": {
       "honor": 1237,
-      "might": 165489914,
+      "might": 165510605,
       "loot_current": 144693193
     },
     "30359": {
       "honor": 971,
-      "might": 134488276,
+      "might": 134301674,
       "loot_current": 153472970
     },
     "173692": {
       "honor": 865,
-      "might": 127388652,
+      "might": 127384544,
       "loot_current": 62882084
     },
     "888925": {
       "honor": 1481,
-      "might": 120256820,
+      "might": 120260582,
       "loot_current": 4843282
     },
     "1679328": {
       "honor": 1244,
-      "might": 117095499,
+      "might": 115401880,
       "loot_current": 53202419
     },
     "340001": {
@@ -730,23 +730,23 @@
       "loot_current": 49953770
     },
     "1417454": {
-      "honor": 1291,
-      "might": 108942271,
-      "loot_current": 260365153
+      "honor": 1982,
+      "might": 108792415,
+      "loot_current": 260898917
     },
     "53340": {
       "honor": 1312,
-      "might": 101918694,
+      "might": 101949491,
       "loot_current": 13056941
     },
     "1197230": {
       "honor": 1358,
-      "might": 95727332,
+      "might": 95857567,
       "loot_current": 212180350
     },
     "140466": {
       "honor": 618,
-      "might": 95429273,
+      "might": 95430791,
       "loot_current": 19063441
     },
     "1848844": {
@@ -756,17 +756,17 @@
     },
     "1295460": {
       "honor": 1883,
-      "might": 88508523,
+      "might": 88511293,
       "loot_current": 119568102
     },
     "1598120": {
       "honor": 1198,
-      "might": 85278970,
+      "might": 85383827,
       "loot_current": 41366720
     },
     "1270327": {
       "honor": 1082,
-      "might": 82853501,
+      "might": 82859177,
       "loot_current": 3250693
     },
     "642004": {
@@ -776,12 +776,12 @@
     },
     "638767": {
       "honor": 801,
-      "might": 68819482,
+      "might": 68838861,
       "loot_current": 1963193
     },
     "1834928": {
       "honor": 1032,
-      "might": 64286062,
+      "might": 64288462,
       "loot_current": 17668458
     },
     "222651": {
@@ -796,17 +796,17 @@
     },
     "1847009": {
       "honor": 1712,
-      "might": 58509301,
-      "loot_current": 220065729
+      "might": 58504495,
+      "loot_current": 220297968
     },
     "854121": {
       "honor": 1775,
-      "might": 57010811,
+      "might": 57009061,
       "loot_current": 4318949
     },
     "60811": {
       "honor": 2071,
-      "might": 54994297,
+      "might": 54993087,
       "loot_current": 21107247
     },
     "1936378": {
@@ -821,7 +821,7 @@
     },
     "535240": {
       "honor": 1741,
-      "might": 48502988,
+      "might": 48506321,
       "loot_current": 50407617
     },
     "1153991": {
@@ -844,15 +844,15 @@
       "might": 40417340,
       "loot_current": 2181281
     },
-    "1870884": {
-      "honor": 1049,
-      "might": 37414164,
-      "loot_current": 18498959
-    },
     "1331978": {
       "honor": 957,
       "might": 37342589,
       "loot_current": 24972449
+    },
+    "1870884": {
+      "honor": 1049,
+      "might": 37323157,
+      "loot_current": 18498959
     },
     "1170944": {
       "honor": 1346,
@@ -861,37 +861,37 @@
     },
     "26911": {
       "honor": 1205,
-      "might": 34514895,
-      "loot_current": 263701044
+      "might": 34564793,
+      "loot_current": 263752909
     },
     "1806100": {
       "honor": 2146,
-      "might": 33761411,
-      "loot_current": 246441518
+      "might": 34059455,
+      "loot_current": 246453371
     },
     "1957380": {
       "honor": 763,
       "might": 24729215,
       "loot_current": 12345104
     },
-    "1345366": {
-      "honor": 1238,
-      "might": 24380527,
-      "loot_current": 2308090
-    },
     "230756": {
       "honor": 1252,
-      "might": 22843564,
+      "might": 24636146,
       "loot_current": 313013184
+    },
+    "1345366": {
+      "honor": 1129,
+      "might": 24303024,
+      "loot_current": 2308090
     },
     "1230550": {
       "honor": 694,
-      "might": 22636276,
+      "might": 22534969,
       "loot_current": 228325857
     },
     "1836535": {
       "honor": 681,
-      "might": 22226412,
+      "might": 22346584,
       "loot_current": 4513215
     },
     "1936831": {
@@ -906,37 +906,37 @@
     },
     "1915987": {
       "honor": 838,
-      "might": 15549599,
+      "might": 15558174,
       "loot_current": 439179437
     },
     "511724": {
       "honor": 1115,
-      "might": 14602501,
+      "might": 14833581,
       "loot_current": 13215568
     },
     "1772369": {
       "honor": 940,
-      "might": 14038285,
+      "might": 14039077,
       "loot_current": 106880110
     },
     "1951415": {
       "honor": 653,
-      "might": 10571971,
+      "might": 10567996,
       "loot_current": 16787523
     },
     "1950953": {
       "honor": 1004,
-      "might": 10296608,
+      "might": 10277090,
       "loot_current": 147013002
     },
     "1856395": {
       "honor": 795,
-      "might": 9292338,
-      "loot_current": 3563877
+      "might": 9315838,
+      "loot_current": 3456961
     },
     "1504951": {
       "honor": 1202,
-      "might": 8681657,
+      "might": 8681877,
       "loot_current": 38877210
     },
     "1957599": {
@@ -946,12 +946,12 @@
     },
     "1798301": {
       "honor": 844,
-      "might": 7115380,
+      "might": 7121320,
       "loot_current": 101493451
     },
     "1382313": {
       "honor": 919,
-      "might": 2719092,
+      "might": 2626494,
       "loot_current": 181097688
     },
     "1813640": {
